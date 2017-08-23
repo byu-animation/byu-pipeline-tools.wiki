@@ -1,4 +1,4 @@
-[//]: # (Author: Jeremy Oborn):
+<!-- Author: Jeremy Oborn -->
 # byuam module
 
 The byuam (byu asset management) module describes the infrastructure of a film project through object-oriented programming. The Project object is composed of any number of Body objects. Body objects are either Assets or Shots. Bodies are composed of any number of Element objects. Elements represent the actual application/cache files that artists create. Elements belong to a department, i.e. layout, rigging, lighting, etc. These relationships provide a simple interface for editing metadata and performing common asset management operations:

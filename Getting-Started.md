@@ -8,8 +8,8 @@ If you are looking to work on the pipeline here are the things that would be goo
 	* Git
 
 * Next
-	* BYU's [byuam module]()
-	* BYU's [byugui modeule]()
+	* BYU's [byuam module](byuam)
+	* BYU's [byugui module](byugui)
 	* Houdini's python module [hou](http://sidefx.com/docs/houdini/hom/hou/_index)
 	* Maya's python module [maya.cmds](http://help.autodesk.com/view/MAYAUL/2017/ENU//)
 	* Mari's python module [mari](https://help.thefoundry.co.uk/mari/content/reference_guide/python_functions.html)
