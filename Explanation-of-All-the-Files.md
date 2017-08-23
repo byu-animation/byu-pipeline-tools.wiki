@@ -1,6 +1,6 @@
 ## Explanation of All the Files
 ### app-launch-scripts
-Here lies all of of the scripts that load in the custom tools and launches the software. Most of them will be discussed in more detail in the basic overview of the tools.
+These are all of the scripts that launch our custom versions of Maya, Houdini, Mari, and Nuke. All they do is set a buch of environment variables that the Maya, et al can recognize so that they can find the scripts, icons, and files for the tools. All of the scripts are bash files.
 #### project_env.sh
 This script sets all of the environment variables that most of the programs need and all of the other scripts call this script. If many programs need something add it here. If just one needs it add it to the appropriate script.
 ### assets
