@@ -13,4 +13,4 @@ This folder holds all the code for asset management. Here you find information a
 This folder holds all the common gui elements that our custom tools use.
 byugui/assets has some images that data that some of the elements use.
 ## tools Folders
-These folders contain all of the scripts for that are specific to the various software packages in the pipeline. These are discussed in more detail in the [Tools section](https://github.com/byu-animation/byu-pipeline-tools/wiki/Tools).
+These folders contain all of the scripts for that are specific to the various software packages in the pipeline. These are discussed in more detail in the [Tools section](Tools).

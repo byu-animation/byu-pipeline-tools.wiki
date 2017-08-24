@@ -1,16 +1,50 @@
 # Body
-A [project](TODO) is made up of various bodies. The pipeline handles three different types of bodies: Assets, Tools, and Shots.
+A [project](project) is made up of various bodies. The pipeline handles three different types of bodies: Assets, Tools, and Shots.
+A body is made up of different [elements](element).
+With the body class you will have access to important things like the name of the body, where it is stores, and all of it's elements.
+
+## Nested Classes
+* Asset
+* Tool
+* Shot
+
+## Static Methods
+* create_new_dict(name)
+* default_departments()
+* get_parent_dir()
+
+## Instance Methods
+* get_name(self)
+* is_shot(self)
+* is_asset(self)
+* is_tool(self)
+* get_description(self, department, name=Element.DEFAULT_NAME)
+* get_element(self, department, name=Element.DEFAULT_NAME)
+* create_element(self, department, name)
+* list_elements(self, department)
+* add_reference(self, reference)
+* remove_reference(self, reference)
+* update_description(self, description)
+* get_references(self)
+* has_relation(self, attribute, relate, value)
 
 ## Assets
-Assets are either props, accessories, sets, or characters. Assets are composed of various [elements](TODO): models, rigs, textures, designs, materials, and assemblies.
-A common misconception is that an asset is the same as a model, however the appropriate relationship (at least as the pipeline tools see it) is to say that an asset has a model, it is a subtle difference and you will likely hear people (even those that are very familiar with the difference) slip up with it all the time. So just keep in mind as you read through this documentation and talk to others that an asset could potentially refer to:
+Each Asset has an Asset type which is either prop, accessory, set, or character. The type can be used to allow the asset to behave differently. For example you might have a filter to find all character rigs; you could take advantage of the fact that accessories don't have rigs while props might; or in Houdini you might assemble sets differently than you would assemble other assets. As of August 2017 we don't take advantage of this feature very much. You can make more stuff with it.
+As a general rule characters are creatures and people, props are the things they interact with and therefore need to be rigged/animated, accessories are all other items, and sets are collections of props and accessories.
+Assets elements: models, rigs, textures, designs, materials, and assemblies.
+A common misconception is that an asset is the same as a model, however the appropriate relationship is to say that an asset has a model, so be careful how you throw those terms around.
 
-something useful or valuable
-short for Houdini Digital Asset
-a model
-Often it is used in place of body, maybe because the asset is the most common type of body. Or perhaps because "creating a body" sounds stranger than "creating an asset."
-Tools refer to the Houdini digital assets (HDAs) that have been developed specifically for the film. HDAs can be created to assist in various things while working in Houdini and saving them in the pipeline will allow everybody to have access to these tools. Tools are only composed of one sub element: HDAs.
-Shots are...well shots I guess. The elements that make a shot are animations, character effects, compositions, effects, layouts, lighting, and renders.
-To better understand how the pipeline works you first should understand the life of these bodies. And to understand the life of a body you need to understand these terms:
+### Instance Methods
+* get_type(self)
+* update_type(self, new_type)
 
-*Note: For the sake of clarity we will discuss these terms looking at the specific case of the model element of an asset body. But everything should also apply to other elements and other bodies as well.
+## Tools
+Tools refer to the Houdini digital assets (HDAs) that have been developed specifically for the film.
+Tool elements: HDAs.
+
+## Shots
+Shot elements: animations, character effects, compositions, effects, layouts, lighting, and renders.
+
+### Instance Methods
+* get_frame_range(self)
+* update_frame_range(self, new_type)
