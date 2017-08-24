@@ -29,9 +29,8 @@ You may have noticed that in the Dashboard there is no "Add Blade" button. So ho
 * Job - This is the top level process for the Render Farm to do. It can be broken down into tasks and sub-tasks which can down in parallel to each other. Typically we will have a job for each the shots and then a tasks for each of the layers and then sub tasks for each of the frames in those layers.
 Machine - see Tractor Blade
 Mantra - Houdini's Renderer
-* NB - Nota bene - observe carefully or take special notice (used in written text to draw attention to what follows) Literally 'note well!' It's Latin and makes me feel smart. So I use it. Hopefully I use it correctly. Nothing more embarrassing than trying to sound smart but then revealing that you are actually a complete imbecile.
-Render Farm - A bunch of computers working together to render stuff. If you have 50 computers rendering 50 frames then you get done in the time it takes one computer to render one frame. Instead of one computer taking 50 times longer.
-Render User - this is the user that the farm uses to work. This user needs to have permissions to access all of the folders for the all of the assets. The username is "render" and you will have to talk to Seth Holladay to get the passwords. There are two users apparently. One is a local user for the blades and only works on the blades and the other is a network user
+* Render Farm - A bunch of computers working together to render stuff. If you have 50 computers rendering 50 frames then you get done in the time it takes one computer to render one frame. Instead of one computer taking 50 times longer.
+* Render User - this is the user that the farm uses to work. This user needs to have permissions to access all of the folders for the all of the assets. The username is "render" and you will have to talk to Seth Holladay to get the passwords. There are two users apparently. One is a local user for the blades and only works on the blades and the other is a network user
 * Spool - Sending a job to the tractor.
 * Task - See also Job. Its pretty much like a sub job. I think.
 * Tractor - software made by Pixar to enable you to make and maintain a render farm.

@@ -29,6 +29,7 @@
 * [Style Guide](Style-Guide)
 * [Tools](Tools)
 * [Operations](Operations)
+* [Tractor](Pixar-Tractor)
 * [Glossary](Glossary)
 
 # Other Guides
