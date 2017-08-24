@@ -17,6 +17,14 @@ Additionally there are some files in the $BYU_PROJECT_DIR/users directories. Whe
 
 Each time a user checkouts a file if it will update the .checkout file that is located in $BYU_PROJECT_DIR/users/USERNAME/ELEMENT_NAME/ directory. This file will have all the information about the checkout. When it happened, which element was being checked out, who checked it out etc.
 
+## Renaming Assets
+If you want to rename anything you need to make sure that all of these files have been updated appropriately.
+Things you will have to change:
+* .element file -> parent
+* .body -> name
+* body's directory in $BYU_PROJECT_DIR/production/BODY_TYPE/
+* Technically the .checkout -> body_name would have to change but finding every checkout file that uses that body might be difficult. I think it would be best to leave them alone and let the pipeline create a new checkout file when the user checks out the asset again. Therefore you might want to avoid relying on the checkout file for the body_name unless you just barely created it.
+
 ## Accessing the Data
 Each of these saved files have a corresponding class that allows you to access their information.
 

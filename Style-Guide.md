@@ -18,3 +18,6 @@ The typical work flow is:
 
 ## Camel Case or Underscores or Dashes?
 I am torn about this one. I think we just need to pick one and stick to it. But not dashes. That's no good for python or anything for that matter. Why was that even an option. For file names?
+
+## Double Quotes or Single Quotes?
+I like single quotes.
