@@ -1,14 +1,12 @@
 # Environment
-
 The environment class allows you to access the information stored in the [.project file](Project-File-Structure) for the project.
 
 It also takes care of some related operations. It can use the email information from the .project file to send out emails and given a username it can get a users workspace.
 
 ## Nested Classes
-* User
-* Department
-* Status
-* Asset Type
+* [User](User)
+* [Department](Department)
+* [Status](Status)
 
 ## Static Methods
 * create_new_dict(name, assets_dir, shots_dir, tools_dir, users_dir, hda_dir, email_address=None, email_password=None):

@@ -4,13 +4,13 @@ Elements do a lot of the heavy lifting. This class does the checkout, publish, a
 The element class also allows you to access the information stored in the [.element file](Project-File-Structure) for each element.
 
 ## Nested Classes
-* [Checkout](checkout)
-* AssetElement
-* ShotElement
+* [Checkout](Checkout)
+* [AssetElement](AssetElement)
+* [ShotElement](ShotElement)
 
 ## Sub-classes
-* Houdini.py
-* Maya.py
+* [HDAElement](HDAElement)
+* [MayaElement.py](MayaElement)
 
 ## Static Methods
 * create_new_dict(name, department, parent_name):
