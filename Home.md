@@ -17,7 +17,7 @@ If you are new to pipeline tool development head over to the [getting started](G
 The most important things to learn are the [byuam](byuam) and [byugui](byugui) modules. These modules are the heart of the BYU pipeline tools and understanding them and knowing what functions are at your disposal will save you a lot of time.
 
 ## All of the files
-If you are anything like me then at first all of the files can be a little intimidating. The [project walk-through](Project-Walkthrough) will help you understand what files are where, and the [project-file-structure](Project-File-Structure) will help you learn about how the pipeline keeps track of all of the bodies.
+If you are anything like me then at first all of the files can be a little intimidating. The [project walkthrough](Project-Walkthrough) will help you understand what files are where, and the [project file structure](Project-File-Structure) will help you learn about how the pipeline keeps track of all of the bodies.
 
 ## Spaces or Tabs?
 We want our code to be consistent. Checkout the [style guide](Style-Guide) to find out how you can help in that endeavor!
