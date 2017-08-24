@@ -1,22 +1,16 @@
 # Element
 Elements do a lot of the heavy lifting. This class does the checkout, publish, assignments, and caching stuff.
 
+The element class also allows you to access the information stored in the [.element file](Project-File-Structure) for each element.
+
 ## Nested Classes
 * [Checkout](checkout)
 * AssetElement
 * ShotElement
 
-The checkout class is pretty important. When you checkout an element you will get an object that is of type Checkout. I need to do some more research to fully understand this one.
-<!-- TODO Figure out what they do and write it here -->
-
-As far as I can tell AssetElement and ShotElement don't really do anything at all. In fact in the element class there is a note that asks if we even need them. But I don't know so I'm just going to leave it there for now.
-
 ## Sub-classes
-Houdini.py
-Maya.py
-
-I'm guessing that since elements save the files all the time that perhaps these sub-classes have the specific information for Houdini or Maya files?
-<!-- TODO Figure out what they do and write it here -->
+* Houdini.py
+* Maya.py
 
 ## Static Methods
 * create_new_dict(name, department, parent_name):

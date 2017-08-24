@@ -2,6 +2,7 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
 * [Project Walkthrough](Project-Walkthrough)
+* [Project File Structure](Project-File-Structure)
 
 * [byuam](byuam)
 	* [body](body)

@@ -1,6 +1,7 @@
 # Project
 
 The Project is your access point to all of the bodies in the pipeline.
+
 To get the a project ready to go just do this:
 
 ```Python
@@ -17,7 +18,7 @@ asset = project.get_asset('grendel')
 username = project.get_current_username()
 ```
 
-Just to name a few. Project has some really helpful stuff
+The project class also has an [environment object](environment) as part of it's definition. This environment object allows you to access the information stored in the [.project file](Project-File-Structure) for the project.
 
 ## Instance Methods
 * \__init__(self)
