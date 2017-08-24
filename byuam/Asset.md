@@ -7,6 +7,9 @@ Assets elements: models, rigs, textures, designs, materials, and assemblies.
 
 A common misconception is that an asset is the same as a model, however the appropriate relationship is to say that an asset has a model, so be careful how you throw those terms around.
 
+Asset is a subclass of the [Body](Body) module.
+Asset is a child class of the [Body](Body) class.
+
 ## Instance Methods
 * get_type(self)
 * update_type(self, new_type)

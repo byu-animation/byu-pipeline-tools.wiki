@@ -1,6 +1,7 @@
 # Department
 The Department class enumerates all of the different types of Elements there are in the pipeline.
-Department is a subclass of [Environment](Environment)
+
+Department is a subclass of the [Environment](Environment) module.
 
 ## Departments
 

@@ -1,7 +1,7 @@
 # User
-User is a subclass of [Environment](Environment).
-
 The user class also allows you to access the information stored in the [.user file](Project-File-Structure) for each user.
+
+User is a subclass of the [Environment](Environment) module.
 
 ## Static Methods
 * create_new_dict(username):
