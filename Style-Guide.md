@@ -17,7 +17,10 @@ The typical work flow is:
 1. Put in the folder for the tools and for the website instructions.
 
 ## Camel Case or Underscores or Dashes?
-I am torn about this one. I think we just need to pick one and stick to it. But not dashes. That's no good for python or anything for that matter. Why was that even an option. For file names?
+I am torn about this one. I think we just need to pick one and stick to it. But not dashes. That's no good for python or anything for that matter. Why was that even an option. For file names? I think we we should go with camel case.
 
 ## Double Quotes or Single Quotes?
 I like single quotes.
+
+## Global Variables
+No. We should pass in variables into call backs using lambda functions
