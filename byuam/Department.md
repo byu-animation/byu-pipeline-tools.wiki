@@ -24,3 +24,6 @@ Department is a subclass of the [Environment](Environment) module.
 
 ### Tool Departments
 * HDA
+
+### Crowds Departments
+* CYCLES

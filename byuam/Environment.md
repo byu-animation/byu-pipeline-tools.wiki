@@ -9,7 +9,7 @@ It also takes care of some related operations. It can use the email information 
 * [Status](Status)
 
 ## Static Methods
-* create_new_dict(name, assets_dir, shots_dir, tools_dir, users_dir, hda_dir, email_address=None, email_password=None):
+* create_new_dict(name, assets_dir, shots_dir, tools_dir, crowds_dir, users_dir, hda_dir, email_address=None, email_password=None):
 
 ## Instance Methods
 * \__init__(self)
@@ -18,6 +18,7 @@ It also takes care of some related operations. It can use the email information 
 * get_assets_dir(self)
 * get_shots_dir(self)
 * get_tools_dir(self)
+* get_crowds_dir(self)
 * get_hda_dir(self)
 * \_create_user(self, username)
 * get_user(self, username=None)

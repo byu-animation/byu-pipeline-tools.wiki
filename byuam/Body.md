@@ -12,6 +12,7 @@ The body class also allows you to access the information stored in the [.body fi
 * [Asset](Asset)
 * [Tool](Tool)
 * [Shot](Shot)
+* [CrowdCycle](CrowdCycle)
 
 ## Static Methods
 * create_new_dict(name)
@@ -23,6 +24,7 @@ The body class also allows you to access the information stored in the [.body fi
 * is_shot(self)
 * is_asset(self)
 * is_tool(self)
+* is_crowd_cycle(self)
 * get_description(self, department, name=Element.DEFAULT_NAME)
 * get_element(self, department, name=Element.DEFAULT_NAME)
 * create_element(self, department, name)

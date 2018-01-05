@@ -12,4 +12,5 @@ Each department should define a factory method that will return the proper subcl
 * hda_element_factory(self, filepath)
 * asset_element_factory(self, filepath)
 * shot_element_factory(self, filepath)
+* cycle_element_factory(self, filepath)
 * create_element(self, department, filepath=None)
