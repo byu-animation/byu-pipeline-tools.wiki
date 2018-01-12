@@ -6,6 +6,7 @@ Department is a subclass of the [Environment](Environment) module.
 ## Departments
 
 ### Asset Departments
+Departments.ASSET_DEPTS is a list of the following departments:
 * DESIGN
 * MODEL
 * RIG
@@ -13,6 +14,7 @@ Department is a subclass of the [Environment](Environment) module.
 * LAYOUT
 
 ### Shot Departments
+Departments.SHOT_DEPTS is a list of the following departments:
 * ANIM
 * TEXTURE
 * MATERIAL
@@ -23,7 +25,9 @@ Department is a subclass of the [Environment](Environment) module.
 * COMP
 
 ### Tool Departments
+Departments.TOOL_DEPTS is a list of the following departments:
 * HDA
 
 ### Crowds Departments
+Departments.CROWD_DEPTS is a list of the following departments:
 * CYCLES
